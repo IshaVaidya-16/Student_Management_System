@@ -1,3 +1,4 @@
+
 HELP.md
 target/
 .mvn/wrapper/maven-wrapper.jar
@@ -31,3 +32,30 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### React / Node ###
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+
+### Database files ###
+*.sql
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.bak
+
+### Environment and secrets ###
+.env
+.env.*
+!.env.example
+application-local.properties
+application-dev.properties
+
+### Logs and temporary files ###
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
