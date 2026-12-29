@@ -1,6 +1,7 @@
 Student Management System
 
 A full-stack web application developed using Java Spring Boot, React.js, and MySQL to manage student records, departments, and courses efficiently.
+
 The application provides a centralized dashboard where users can perform student CRUD operations, search and filter records, view departments and courses, and monitor dynamic dashboard statistics.
 
 Features
@@ -35,7 +36,6 @@ Responsive user interface.
 REST API integration.
 Global exception handling.
 Database relationship management.
-
 Technology Stack
 Technology	Purpose
 Java	Backend programming
@@ -52,7 +52,6 @@ Maven	Dependency management and build
 JUnit	Unit testing
 Mockito	Mocking dependencies
 MySQL Workbench	Database management
-
 System Architecture
 
 The application follows a three-tier architecture.
@@ -93,7 +92,6 @@ Service processes the business logic.
 Repository communicates with MySQL through JPA and Hibernate.
 Spring Boot returns a JSON response.
 React updates the user interface.
-
 Project Structure
 text
 student-management-system/
@@ -170,7 +168,7 @@ Each Student belongs to one Department and one Course.
 
 Implemented using JPA @ManyToOne and @JoinColumn annotations.
 
-🔗 REST API Endpoints
+REST API Endpoints
 
 Backend URL: http://localhost:8080
 
@@ -187,7 +185,6 @@ GET	/departments	Get all departments
 Course API
 HTTP Method	Endpoint	Description
 GET	/courses	Get all courses
-
 Installation and Setup
 Prerequisites
 
@@ -298,7 +295,6 @@ Search and filtering.
 Pagination.
 Frontend functionality.
 Responsive UI testing.
-
 Concepts Learned
 
 Through this project, I gained practical experience in:
@@ -320,7 +316,6 @@ Form validation.
 Exception handling.
 JUnit and Mockito testing.
 Maven build and dependency management.
-
 Project Objective
 
 The main objective of this project was to develop a complete full-stack application and understand how frontend, backend, and database technologies work together.
